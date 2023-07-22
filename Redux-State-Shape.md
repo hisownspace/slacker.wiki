@@ -1,52 +1,36 @@
 ```
 {
   users: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   workspaces: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   channels: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   messages: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   workspaceChannels: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   channelMessages: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   workspaceUsers: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
   channelUsers: {
-    byId: {
-    },
-    allIds(ordered): {
-    },
+    byId: {},
+    allIds(ordered): [],
   },
 }
 ```
